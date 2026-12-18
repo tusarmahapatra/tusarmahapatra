@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="302" viewBox="0 0 1200 302"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset=".55" stop-color="#0a0f24"/><stop offset="1" stop-color="#120a26"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="0 0;600 0;0 0" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+</defs>
+<rect width="1200" height="302" rx="16" fill="#070b16" stroke="#1f2a44"/>
+<text x="34" y="34" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1.5" fill="#64748b">// WHAT I REACH FOR</text>
+<rect x="200" y="28" width="0" height="2" fill="url(#neon)"><animate attributeName="width" from="0" to="966" dur="1.6s" fill="freeze"/></rect>
+<text x="34" y="77" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#a78bfa">AI &amp; AGENTS</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur=".4s" fill="freeze"/>
+<rect x="200" y="58" width="124" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="215" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="226" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Azure OpenAI</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.05s" dur=".4s" fill="freeze"/>
+<rect x="333.6" y="58" width="87" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="348.6" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="359.6" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">GPT-5.1</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.10s" dur=".4s" fill="freeze"/>
+<rect x="430.70000000000005" y="58" width="102" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="445.70000000000005" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="456.70000000000005" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">LangGraph</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".4s" fill="freeze"/>
+<rect x="542.4000000000001" y="58" width="102" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="557.4000000000001" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="568.4000000000001" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">LangChain</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.20s" dur=".4s" fill="freeze"/>
+<rect x="654.1000000000001" y="58" width="131" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="669.1000000000001" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="680.1000000000001" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">MCP / FastMCP</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.25s" dur=".4s" fill="freeze"/>
+<rect x="795.0000000000001" y="58" width="146" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="810.0000000000001" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="821.0000000000001" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Azure AI Search</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur=".4s" fill="freeze"/>
+<rect x="950.5000000000001" y="58" width="94" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="965.5000000000001" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="976.5000000000001" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">DeepEval</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur=".4s" fill="freeze"/>
+<rect x="1054.9" y="58" width="72" height="30" rx="15" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".35"/>
+<circle cx="1069.9" cy="73" r="3.5" fill="#a78bfa"/>
+<text x="1080.9" y="77.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">RAGAS</text></g><text x="34" y="123" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#22d3ee">BACKEND</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.40s" dur=".4s" fill="freeze"/>
+<rect x="200" y="104" width="80" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="215" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="226" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Python</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur=".4s" fill="freeze"/>
+<rect x="289.8" y="104" width="87" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="304.8" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="315.8" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">FastAPI</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur=".4s" fill="freeze"/>
+<rect x="386.9" y="104" width="102" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="401.9" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="412.9" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">C# / .NET</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur=".4s" fill="freeze"/>
+<rect x="498.59999999999997" y="104" width="146" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="513.5999999999999" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="524.5999999999999" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Azure Functions</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur=".4s" fill="freeze"/>
+<rect x="654.0999999999999" y="104" width="116" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="669.0999999999999" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="680.0999999999999" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">App Service</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur=".4s" fill="freeze"/>
+<rect x="780.3999999999999" y="104" width="109" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="795.3999999999999" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="806.3999999999999" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">SQL Server</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.70s" dur=".4s" fill="freeze"/>
+<rect x="899.3999999999999" y="104" width="72" height="30" rx="15" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="914.3999999999999" cy="119" r="3.5" fill="#22d3ee"/>
+<text x="925.3999999999999" y="123.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">T-SQL</text></g><text x="34" y="169" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#34d399">ML &amp; DATA</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur=".4s" fill="freeze"/>
+<rect x="200" y="150" width="94" height="30" rx="15" fill="#0b1120" stroke="#34d399" stroke-opacity=".35"/>
+<circle cx="215" cy="165" r="3.5" fill="#34d399"/>
+<text x="226" y="169.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">LightGBM</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.80s" dur=".4s" fill="freeze"/>
+<rect x="304.4" y="150" width="80" height="30" rx="15" fill="#0b1120" stroke="#34d399" stroke-opacity=".35"/>
+<circle cx="319.4" cy="165" r="3.5" fill="#34d399"/>
+<text x="330.4" y="169.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">pandas</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.85s" dur=".4s" fill="freeze"/>
+<rect x="394.2" y="150" width="124" height="30" rx="15" fill="#0b1120" stroke="#34d399" stroke-opacity=".35"/>
+<circle cx="409.2" cy="165" r="3.5" fill="#34d399"/>
+<text x="420.2" y="169.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">scikit-learn</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur=".4s" fill="freeze"/>
+<rect x="527.8" y="150" width="94" height="30" rx="15" fill="#0b1120" stroke="#34d399" stroke-opacity=".35"/>
+<circle cx="542.8" cy="165" r="3.5" fill="#34d399"/>
+<text x="553.8" y="169.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Power BI</text></g><text x="34" y="215" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#fbbf24">PLATFORM</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur=".4s" fill="freeze"/>
+<rect x="200" y="196" width="72" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="215" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="226" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Azure</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.00s" dur=".4s" fill="freeze"/>
+<rect x="282.5" y="196" width="80" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="297.5" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="308.5" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Docker</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur=".4s" fill="freeze"/>
+<rect x="372.3" y="196" width="109" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="387.3" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="398.3" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Kubernetes</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.10s" dur=".4s" fill="freeze"/>
+<rect x="491.3" y="196" width="102" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="506.3" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="517.3" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Terraform</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.15s" dur=".4s" fill="freeze"/>
+<rect x="603.0" y="196" width="58" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="618.0" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="629.0" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Git</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".4s" fill="freeze"/>
+<rect x="670.9" y="196" width="124" height="30" rx="15" fill="#0b1120" stroke="#fbbf24" stroke-opacity=".35"/>
+<circle cx="685.9" cy="211" r="3.5" fill="#fbbf24"/>
+<text x="696.9" y="215.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">App Insights</text></g><text x="34" y="261" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#f472b6">FRONTEND</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.25s" dur=".4s" fill="freeze"/>
+<rect x="200" y="242" width="87" height="30" rx="15" fill="#0b1120" stroke="#f472b6" stroke-opacity=".35"/>
+<circle cx="215" cy="257" r="3.5" fill="#f472b6"/>
+<text x="226" y="261.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Angular</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.30s" dur=".4s" fill="freeze"/>
+<rect x="297.1" y="242" width="72" height="30" rx="15" fill="#0b1120" stroke="#f472b6" stroke-opacity=".35"/>
+<circle cx="312.1" cy="257" r="3.5" fill="#f472b6"/>
+<text x="323.1" y="261.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">React</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.35s" dur=".4s" fill="freeze"/>
+<rect x="379.6" y="242" width="87" height="30" rx="15" fill="#0b1120" stroke="#f472b6" stroke-opacity=".35"/>
+<circle cx="394.6" cy="257" r="3.5" fill="#f472b6"/>
+<text x="405.6" y="261.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Node.js</text></g></svg>

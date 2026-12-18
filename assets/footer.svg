@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset=".55" stop-color="#0a0f24"/><stop offset="1" stop-color="#120a26"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="0 0;600 0;0 0" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+
+<clipPath id="fc"><rect width="1200" height="170" rx="16"/></clipPath></defs>
+<g clip-path="url(#fc)"><rect width="1200" height="170" fill="url(#bg)"/>
+<path fill="#22d3ee" opacity=".10"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 120 Q300 80 600 120 T1200 120 V170 H0Z;M0 120 Q300 160 600 120 T1200 120 V170 H0Z;M0 120 Q300 80 600 120 T1200 120 V170 H0Z"/></path>
+<path fill="#a78bfa" opacity=".12"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 135 Q300 165 600 135 T1200 135 V170 H0Z;M0 135 Q300 105 600 135 T1200 135 V170 H0Z;M0 135 Q300 165 600 135 T1200 135 V170 H0Z"/></path>
+<text x="600" y="66" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="url(#neon)">Let's build something that thinks.</text>
+<text x="600" y="96" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b">always up for a conversation about agents, MCP &amp; hard backend problems</text></g>
+<rect x=".5" y=".5" width="1199" height="169" rx="16" fill="none" stroke="#1f2a44"/></svg>
