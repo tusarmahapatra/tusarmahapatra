@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tusarmahapatra.github.io/tusar-portfolio/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;
+  <a href="https://tusarmahapatra.github.io/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/tusar-ranjan-mahapatra-sde"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;
   <a href="https://dev.to/tusar6701"><img src="./assets/btn-dev.svg" height="44" alt="DEV.to" /></a>
 </p>
